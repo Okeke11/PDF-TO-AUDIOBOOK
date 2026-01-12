@@ -20,7 +20,12 @@ A simple Python script that reads a PDF file and converts the text into an MP3 a
 
    ### Phase 5: Publishing
 
-1.  **Test it locally:** Put a dummy PDF in the folder (name it `book.pdf`), run the script, and check if `audiobook.mp3` is created.
+    ### Next Step: Testing
+    1. Run the new `main.py`.
+    2. A window should pop up.
+    3. Select a PDF, pick a voice, and hit convert.
+
+
 2.  **Generate requirements:** Run `pip freeze > requirements.txt` in your terminal.
 3.  **Push to GitHub:**
     * `git init`
@@ -30,3 +35,4 @@ A simple Python script that reads a PDF file and converts the text into an MP3 a
     * *(Create a new empty repo on GitHub called `pdf-to-audiobook`)*
     * `git remote add origin https://github.com/YOUR_USERNAME/pdf-to-audiobook.git`
     * `git push -u origin main`
+
